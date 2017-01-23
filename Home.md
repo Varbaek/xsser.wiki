@@ -28,7 +28,7 @@ Or by using their installers from:
 
 Using the installers, is the preferred approach as they ship with all the dependencies you need as well. 
 
-Installation and basic usage of Metasploit is outside of the scope, of this comment/tutorial, but use the links above for installation. For usage, please refer to:
+Installation and basic usage of Metasploit is outside of the scope, of this tutorial, but use the links above for installation. For usage, please refer to:
 * https://www.offensive-security.com/metasploit-unleashed/ 
 * http://resources.metasploit.com/
 * https://github.com/rapid7/metasploit-framework/wiki
